@@ -97,6 +97,3 @@ All pre-computed. No GPU, no API calls, no internet required.
 
 ---
 
-## Citation
-
-Yang R, Liang L, Huang B, Wang X. "From Diagnosis to Solution: LayerDx Reveals pLM Encoding Failures, EnzymeDx Delivers Clinical-Grade Enzyme Variant Resolution." 2026.
